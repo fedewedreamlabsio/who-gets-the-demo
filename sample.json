@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-14",
+  "queries": [
+    {
+      "id": "T1",
+      "endpoint": "/free/linkedin/search",
+      "input": {
+        "title": "Founder",
+        "keywords": "indie app",
+        "limit": 5
+      },
+      "httpStatus": 200,
+      "durationSeconds": 7.685,
+      "costUSD": 0,
+      "profileIDs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05"
+      ]
+    },
+    {
+      "id": "T2",
+      "endpoint": "/free/linkedin/search",
+      "input": {
+        "title": "Founder",
+        "keywords": "bootstrapped SaaS",
+        "limit": 5
+      },
+      "httpStatus": 200,
+      "durationSeconds": 4.47,
+      "costUSD": 0,
+      "profileIDs": [
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ]
+    },
+    {
+      "id": "T3",
+      "endpoint": "/free/linkedin/search",
+      "input": {
+        "title": "Founder",
+        "keywords": "indie SaaS",
+        "limit": 5
+      },
+      "httpStatus": 200,
+      "durationSeconds": 3.803,
+      "costUSD": 0,
+      "profileIDs": [
+        "P01",
+        "P11",
+        "P05",
+        "P12",
+        "P13"
+      ]
+    },
+    {
+      "id": "S1",
+      "endpoint": "/free/people/search-by-description",
+      "input": {
+        "description": "Indie app founders who have publicly asked for help getting the first users or beta testers for their own new app. Prioritize a recent first-person post asking how or where to find those first users.",
+        "limit": 5
+      },
+      "httpStatus": 404,
+      "durationSeconds": 66.609,
+      "costUSD": 0,
+      "profileIDs": [],
+      "outcome": "No match or timeout"
+    },
+    {
+      "id": "S2",
+      "endpoint": "/free/people/search-by-description",
+      "input": {
+        "description": "Bootstrapped SaaS founders who have publicly asked for help with launch distribution for their own SaaS. Prioritize a recent first-person post asking which channels to use or where to promote their launch.",
+        "limit": 5
+      },
+      "httpStatus": 404,
+      "durationSeconds": 67.224,
+      "costUSD": 0,
+      "profileIDs": [],
+      "outcome": "No match or timeout"
+    },
+    {
+      "id": "S3",
+      "endpoint": "/free/people/search-by-description",
+      "input": {
+        "description": "Indie SaaS founders who have publicly asked for help making a short launch video, product demo video or launch trailer for their own SaaS. Prioritize a recent first-person post requesting help or recommendations.",
+        "limit": 5
+      },
+      "httpStatus": 404,
+      "durationSeconds": 64.46,
+      "costUSD": 0,
+      "profileIDs": [],
+      "outcome": "No match or timeout"
+    }
+  ]
+}
